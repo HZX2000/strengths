@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>优势测评 - 答题中</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <div class="quiz-header">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="question-number">
+        <span id="currentNum">1</span> / <span id="totalNum">120</span>
+      </div>
+    </div>
+    
+    <div class="quiz-content">
+      <h2 id="questionText" class="question-text"></h2>
+      
+      <div class="options">
+        <button class="option-btn option-a" id="optionA" onclick="selectOption('A')">
+          <span class="option-label">A</span>
+          <span class="option-text" id="optionAText"></span>
+        </button>
+        <button class="option-btn option-b" id="optionB" onclick="selectOption('B')">
+          <span class="option-label">B</span>
+          <span class="option-text" id="optionBText"></span>
+        </button>
+      </div>
+    </div>
+    <p class="footer">基于个人优势识别器理论 | 版权所有 © 黄梓欣</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

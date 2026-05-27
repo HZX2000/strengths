@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>测评说明</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="back-btn" onclick="goToHome()">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M15 19l-7-7 7-7"/>
+      </svg>
+      返回首页
+    </div>
+    <h1 class="title">测评说明</h1>
+    <div class="rules">
+      <div class="rule-item">
+        <div class="rule-icon">1</div>
+        <div class="rule-content">
+          <strong>无对错之分</strong>
+          <p>所有题目均为偏好选择，没有正确或错误答案</p>
+        </div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-icon">2</div>
+        <div class="rule-content">
+          <strong>凭第一直觉</strong>
+          <p>无需过多思考，选择最符合你真实状态的选项</p>
+        </div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-icon">3</div>
+        <div class="rule-content">
+          <strong>不可回退修改</strong>
+          <p>一旦选择无法返回修改，请慎重选择</p>
+        </div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-icon">4</div>
+        <div class="rule-content">
+          <strong>约15分钟完成</strong>
+          <p>共120道题目，请预留足够时间完成测评</p>
+        </div>
+      </div>
+    </div>
+    <button class="btn-primary" onclick="startQuiz()">我已了解，正式开始</button>
+    <p class="footer">基于个人优势识别器理论 | 版权所有 © 黄梓欣</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
