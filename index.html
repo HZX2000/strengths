@@ -16,10 +16,34 @@
     </div>
     <h1 class="title">专属优势天赋测评</h1>
     <p class="subtitle">复刻专业优势测评体系，发现你的核心天赋</p>
+    
+    <div class="quiz-modes">
+      <h3 class="modes-title">选择测评类型</h3>
+      <div class="mode-cards">
+        <button class="mode-card quick" onclick="selectQuizMode('quick')">
+          <div class="mode-icon">⚡</div>
+          <div class="mode-label">30题</div>
+          <div class="mode-desc">3分钟快速测评</div>
+          <div class="mode-hint">适合初步了解</div>
+        </button>
+        <button class="mode-card standard" onclick="selectQuizMode('standard')">
+          <div class="mode-icon">📊</div>
+          <div class="mode-label">60题</div>
+          <div class="mode-desc">8分钟标准测评</div>
+          <div class="mode-hint">推荐选择 · 含职业报告</div>
+        </button>
+        <button class="mode-card professional" onclick="selectQuizMode('professional')">
+          <div class="mode-icon">🎯</div>
+          <div class="mode-label">120题</div>
+          <div class="mode-desc">15分钟专业测评</div>
+          <div class="mode-hint">精准深入 · 含职业报告</div>
+        </button>
+      </div>
+    </div>
+    
     <p class="description">
-      共120道二选一题目，无需思考对错，凭第一直觉作答，全程约15分钟
+      二选一偏好题，无需思考对错，凭第一直觉作答
     </p>
-    <button class="btn-primary" onclick="goToIntro()">开始测评</button>
     <p class="footer">基于个人优势识别器理论 | 版权所有 © 黄梓欣</p>
   </div>
   <script src="script.js"></script>

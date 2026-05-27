@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>优势测评报告</title>
   <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
 </head>
 <body>
   <div class="result-container">
@@ -17,6 +18,7 @@
       <div class="warning-icon">⚠</div>
       <h3>作答不认真，请重新测评</h3>
       <p>检测到您可能存在连续单选同一选项的情况，建议重新认真作答以获取准确结果</p>
+      <button class="btn-primary" onclick="goToHome()">重新测评</button>
     </div>
     
     <div id="resultContent" class="result-content">
@@ -28,9 +30,27 @@
       </div>
       
       <div class="strengths-list" id="strengthsList"></div>
+      
+      <div id="careerReport" class="career-report"></div>
     </div>
     
     <div class="result-footer">
+      <div class="action-buttons">
+        <button class="btn-secondary" onclick="shareResult()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+          分享结果
+        </button>
+        <button class="btn-secondary" onclick="saveResultAsPDF()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          保存PDF报告
+        </button>
+      </div>
       <button class="btn-primary" onclick="goToHome()">重新测评</button>
       <p class="footer">基于个人优势识别器理论 | 版权所有 © 黄梓欣</p>
     </div>
